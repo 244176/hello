@@ -1,2 +1,2 @@
 # hello
-My first repository on GitHub.I love coffee,pizza and humbergers
+My first repository on GitHub
